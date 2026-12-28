@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Pearl light palette harmonizing with the DayDock purple & yellow cover */
+  --color-dock-bg: #f8f7fb;
+  --color-dock-bg-deep: #f0edf6;
+  --color-dock-surface: #ffffff;
+  --color-dock-surface-hover: #f4f1fa;
+  --color-dock-border: #e1dceb;
+  --color-dock-yellow: #ffca4b;
+  --color-dock-yellow-hover: #f5be35;
+  --color-dock-yellow-ink: #1d0a3c;
+  --color-dock-accent: #9a6000;
+  --color-dock-purple: #462185;
+  --color-dock-text: #1d0a3c;
+  --color-dock-muted: #4b4062;
+  --color-dock-subtle: #6b6084;
+
+  /* Accent hues matching the DayDock spreadsheet preview */
+  --color-metric-all: #5b7cfa;
+  --color-metric-done: #1eb88b;
+  --color-metric-open: #8a69f5;
+  --color-metric-today: #efb024;
+  --color-metric-overdue: #eb5e5e;
+  --color-metric-rate: #e05ca3;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-dock-bg);
+    color: var(--color-dock-text);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-dock-bg);
+    color: var(--color-dock-text);
+    overflow-x: clip;
+    min-height: 100svh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-dock-purple);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

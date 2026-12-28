@@ -1,0 +1,6 @@
+{
+  "name": "DayDock — To-Do App Template for Excel & Google Sheets",
+  "description": "Your tasks, docked and sorted. A simple, automated to-do app template for Excel and Google Sheets. Digital download for ₹99.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
